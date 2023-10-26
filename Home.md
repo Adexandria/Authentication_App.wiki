@@ -10,7 +10,7 @@ This is a basic authentication API example that illustrates the functioning of a
  - Dependency Injection
  - ORM e.g EF Core 
 
-## Key Concepts
+## Key Concepts 
 ### JWT (JSON Web Tokens)
 JSON Web Tokens are a compact, URL-safe means of representing claims to be transferred between two parties. In the context of authentication, JWTs are often used to securely transmit information between a client and a server. They consist of three parts: a header, a payload, and a signature.
 
